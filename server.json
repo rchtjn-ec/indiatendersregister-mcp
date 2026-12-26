@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indiatendersregister/mcp",
+  "title": "India Tenders Register",
+  "description": "Indian public tenders, documents, awards and winning firms.",
+  "version": "1.3.0",
+  "websiteUrl": "https://indiatendersregister.com/api",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/indiatendersregister-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indiatendersregister.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://indiatendersregister.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}
