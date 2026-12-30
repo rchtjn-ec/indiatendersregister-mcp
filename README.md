@@ -30,7 +30,7 @@ claude mcp add --transport http indiatendersregister https://indiatendersregiste
 
 ## What it does
 
-MCP for Indian public tenders: 2.22 lakh live, 29.26 lakh in all, with documents, bidder checklists, awards and winners. v1.3.0.
+MCP for Indian public tenders: 2.05 lakh live, 32.65 lakh in all, with documents, bidder checklists, awards and winners. v1.3.0.
 
 This repository is a listing and starter wrapper. The server itself runs at the URL above.
 
